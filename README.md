@@ -20,7 +20,7 @@ When the temperature exceeds 30°C, an LED and buzzer activate to provide an ale
 The DHT22 sensor reads temperature and humidity. The Arduino processes the readings and activates the LED and buzzer when the temperature exceeds the defined threshold of 30°C.
 
 ## Simulation
-Wokwi Project: [Paste your Wokwi link here]
+Wokwi Project: https://wokwi.com/projects/484634625122631681
 
 ## Features
 - Temperature monitoring
